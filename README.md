@@ -4,7 +4,8 @@ Upload your own contracts, policies, manuals and reports, then ask questions in 
 Every answer comes **only** from your documents and points to the exact page and passage it came
 from. When your documents don't contain the answer, Citewise says so instead of guessing.
 
-- **Stack:** TypeScript everywhere · Next.js (App Router) + Tailwind v4 · Express 5 · PostgreSQL 16 + pgvector · pg-boss job queue · Claude (answers, with native citations) · Voyage (embeddings + rerank)
+- **Stack:** TypeScript everywhere · Next.js (App Router) + Tailwind v4 · Express 5 · PostgreSQL 16 + pgvector · pg-boss job queue · Claude (answers, with native citations) · Voyage (embeddings + rerank) · or Google Gemini (free tier, server-verified citations)
+- **Demo video (3 min 20 s):** [docs/demo/citewise-demo.webm](https://github.com/Ashwind62/citewise/raw/main/docs/demo/citewise-demo.webm). Covers all six requirements with live Gemini answers. It opens in Chrome, Edge or Firefox; [download it](https://github.com/Ashwind62/citewise/raw/main/docs/demo/citewise-demo.webm) if it doesn't play inline.
 - **Sample document:** [`samples/Northwind Labs Employee Handbook.pdf`](samples/Northwind%20Labs%20Employee%20Handbook.pdf), a 4-page fictional handbook with 5 tables (one runs across a page break). Good questions to try are listed [below](#try-it).
 
 ---
