@@ -23,7 +23,7 @@ review can check it.
 
 ## 2. Plan first, then build in phases
 
-1. The assistant read the brief and wrote [`IMPLEMENTATION_PLAN.md`](../IMPLEMENTATION_PLAN.md): a requirement
+1. The assistant read the brief and wrote [`IMPLEMENTATION_PLAN.md`](IMPLEMENTATION_PLAN.md): a requirement
    traceability table (every brief quote → mechanism → test), architecture, data model, and an
    explicit out-of-scope list. I reviewed and approved it before any code.
 2. Build phases, each ending green: foundation (auth, RLS, migrations) → ingestion
