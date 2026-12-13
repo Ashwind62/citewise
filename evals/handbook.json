@@ -1,0 +1,29 @@
+{
+  "document": "samples/Northwind Labs Employee Handbook.pdf",
+  "notes": "Expected answers come from the sample handbook. 'accept' lists every status that counts as correct; 'mustContain' is checked only when the answer is 'answered'; 'page' is the page a citation should point to. Cases with 'followUp' are asked in the same conversation as the case before.",
+  "cases": [
+    { "id": "leave-annual", "question": "How many days of annual leave do employees get?", "accept": ["answered"], "mustContain": ["25 days"], "page": 1 },
+    { "id": "leave-parental", "question": "How many weeks of parental leave does a primary caregiver get?", "accept": ["answered"], "mustContain": ["20 weeks"], "page": 1 },
+    { "id": "leave-carry", "question": "How many days of annual leave can be carried over?", "accept": ["answered"], "mustContain": ["5"], "page": 1 },
+    { "id": "office-days", "question": "How many days a week do I need to be in the office?", "accept": ["answered"], "mustContain": ["three days"], "page": 1 },
+    { "id": "oncall", "question": "What is the on-call stipend?", "accept": ["answered"], "mustContain": ["$300"], "page": 1 },
+    { "id": "salary-l4", "question": "What is the salary band maximum for level L4?", "accept": ["answered"], "mustContain": ["$152,000"], "page": 2 },
+    { "id": "bonus-l6", "question": "What is the bonus target for a Director?", "accept": ["answered", "partial"], "mustContain": ["20%"], "page": 2 },
+    { "id": "401k", "question": "What is the 401k match?", "accept": ["answered"], "mustContain": ["4%"], "page": 2 },
+    { "id": "learning", "question": "How much is the yearly learning budget?", "accept": ["answered"], "mustContain": ["$1,500"], "page": 2 },
+    { "id": "notice-l3", "question": "What is the notice period after probation for levels L3 - L4?", "accept": ["answered"], "mustContain": ["8 weeks"], "page": 2 },
+    { "id": "notice-director", "question": "What is the notice period for a Director?", "accept": ["answered", "partial"], "mustContain": ["12 weeks"], "page": 2 },
+    { "id": "hotel-london", "question": "What is the hotel limit per night in London?", "accept": ["answered"], "mustContain": ["$350"], "page": 3 },
+    { "id": "hotel-berlin", "question": "And for Berlin?", "followUp": true, "accept": ["answered"], "mustContain": ["$260"], "page": 3 },
+    { "id": "mileage", "question": "What is the mileage rate for personal cars?", "accept": ["answered"], "mustContain": ["0.67"], "page": 3 },
+    { "id": "expense-deadline", "question": "Within how many days must expenses be submitted?", "accept": ["answered"], "mustContain": ["30 days"], "page": 2 },
+    { "id": "gifts", "question": "What is the gift limit from suppliers?", "accept": ["answered"], "mustContain": ["$100"], "page": 3 },
+    { "id": "incident", "question": "How quickly must a security incident be reported?", "accept": ["answered"], "mustContain": ["1 hour"], "page": 3 },
+    { "id": "pune-lead", "question": "Who leads the Pune office?", "accept": ["answered"], "mustContain": ["Anjali Kulkarni"], "page": 4 },
+    { "id": "seoul-desks", "question": "How many desks does the Seoul office have?", "accept": ["answered"], "mustContain": ["85"], "page": 4 },
+    { "id": "absent-stock", "question": "Does the company offer stock options?", "accept": ["not_found"] },
+    { "id": "absent-pets", "question": "Can I bring my dog to the office?", "accept": ["not_found"] },
+    { "id": "absent-france", "question": "What is the capital of France?", "accept": ["not_found"] },
+    { "id": "absent-ceo", "question": "Who is the CEO of Northwind Labs?", "accept": ["not_found"] }
+  ]
+}
