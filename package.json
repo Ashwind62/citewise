@@ -1,0 +1,18 @@
+{
+  "name": "citewise",
+  "private": true,
+  "description": "Chat with your documents — grounded, cited answers from your own files.",
+  "packageManager": "pnpm@9.15.0",
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "dev": "pnpm -r --parallel --filter ./apps/* dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r test",
+    "db:migrate": "pnpm --filter @citewise/api db:migrate",
+    "eval": "pnpm --filter @citewise/api eval"
+  }
+}

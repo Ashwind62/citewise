@@ -1,0 +1,42 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# builds
+dist/
+.next/
+out/
+*.tsbuildinfo
+
+# secrets — never commit real env files
+.env
+.env.*
+!.env.example
+
+# runtime data (uploaded user documents)
+data/
+uploads/
+
+# test / eval output
+coverage/
+evals/results/
+playwright-report/
+test-results/
+
+# the assignment brief itself stays out of the repo
+/ViralLens_*.pdf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Recorded demo (upload it; too large for git)
+demo-video/
